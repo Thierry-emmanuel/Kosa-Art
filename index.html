@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kosa Art. — Handmade Clothing by Local Artisans</title>
+  <meta name="description" content="Kosa Art creates small-batch, handmade clothing crafted by local artisans. Colour, craft and character in every stitch.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <div class="offer-banner" role="region" aria-label="Welcome offer">
+    <p>10% off your first order with code <strong>WELCOME10</strong></p>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <nav class="site-nav nav-left" aria-label="Primary navigation">
+        <ul>
+          <li><a href="#shop">Collection</a></li>
+          <li><a href="#artisans">Artisans</a></li>
+        </ul>
+      </nav>
+
+      <a class="brand" href="#top" aria-label="Kosa Art home">
+        <img
+          src="assets/kosa-art-logo-stitch.jpg"
+          alt="Kosa Art."
+          class="brand-logo"
+          width="160"
+          height="160"
+        >
+      </a>
+
+      <div class="header-actions">
+        <button type="button" class="cart-trigger" id="cart-trigger" aria-haspopup="dialog">
+          Bag (<span id="cart-count">0</span>)
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Small-batch atelier</p>
+          <h1 id="hero-title">Made by hand.<br>Worn with pride.</h1>
+          <p class="hero-subtitle">Colour, craft and character in every stitch.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#shop">Find your piece</a>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <img
+            src="assets/hero-hoodie.jpg"
+            alt="Woman outdoors wearing a rust-red and cream handwoven patterned hoodie"
+            width="800"
+            height="960"
+            fetchpriority="high"
+          >
+        </div>
+      </div>
+    </section>
+
+    <section id="shop" class="shop-section" aria-labelledby="shop-title">
+      <div class="container">
+        <header class="section-header">
+          <p class="eyebrow">The edit</p>
+          <h2 id="shop-title">Pick your colour</h2>
+        </header>
+
+        <div class="product-grid">
+          <article class="product-card" data-tone="navy" data-id="floral-dress" data-name="Floral dress" data-price="35000">
+            <div class="product-media">
+              <img
+                src="assets/floral-dress.jpg"
+                alt="Handmade navy-blue and cream floral cotton dress"
+                width="600"
+                height="800"
+                loading="lazy"
+              >
+            </div>
+            <div class="product-body">
+              <div class="product-meta">
+                <h3>Floral dress</h3>
+                <span class="swatch" title="Indigo Navy" aria-hidden="true"></span>
+              </div>
+              <p class="product-price">35 000 FCFA</p>
+              <button type="button" class="btn btn-outline add-to-cart">Add to bag</button>
+            </div>
+          </article>
+
+          <article class="product-card" data-tone="olive" data-id="patchwork-trousers" data-name="Patchwork trousers" data-price="28000">
+            <div class="product-media">
+              <img
+                src="assets/patchwork-trousers.jpg"
+                alt="Handmade olive-green and earthy ochre patchwork cotton trousers"
+                width="600"
+                height="800"
+                loading="lazy"
+              >
+            </div>
+            <div class="product-body">
+              <div class="product-meta">
+                <h3>Patchwork trousers</h3>
+                <span class="swatch" title="Earthy Olive" aria-hidden="true"></span>
+              </div>
+              <p class="product-price">28 000 FCFA</p>
+              <button type="button" class="btn btn-outline add-to-cart">Add to bag</button>
+            </div>
+          </article>
+
+          <article class="product-card" data-tone="brown" data-id="embroidered-jacket" data-name="Embroidered jacket" data-price="45000">
+            <div class="product-media">
+              <img
+                src="assets/embroidered-jacket.jpg"
+                alt="Handmade cream and warm-brown hand-embroidered cotton jacket"
+                width="600"
+                height="800"
+                loading="lazy"
+              >
+            </div>
+            <div class="product-body">
+              <div class="product-meta">
+                <h3>Embroidered jacket</h3>
+                <span class="swatch" title="Warm Chestnut" aria-hidden="true"></span>
+              </div>
+              <p class="product-price">45 000 FCFA</p>
+              <button type="button" class="btn btn-outline add-to-cart">Add to bag</button>
+            </div>
+          </article>
+
+          <article class="product-card" data-tone="rust" data-id="patterned-hoodie" data-name="Patterned hoodie" data-price="32000">
+            <div class="product-media">
+              <img
+                src="assets/patterned-hoodie.jpg"
+                alt="Handmade rust-red and cream geometric patterned knit hoodie"
+                width="600"
+                height="800"
+                loading="lazy"
+              >
+            </div>
+            <div class="product-body">
+              <div class="product-meta">
+                <h3>Patterned hoodie</h3>
+                <span class="swatch" title="Terracotta Rust" aria-hidden="true"></span>
+              </div>
+              <p class="product-price">32 000 FCFA</p>
+              <button type="button" class="btn btn-outline add-to-cart">Add to bag</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="artisans" class="artisan-band" aria-labelledby="artisans-title">
+      <div class="container artisan-inner">
+        <p class="eyebrow eyebrow-light">Craftsmanship</p>
+        <h2 id="artisans-title">Every piece has a story</h2>
+        <p class="artisan-lead">Meet the artisans behind your clothes.</p>
+        <p class="artisan-detail">Cut, dyed, and finished in limited runs by independent tailors and weavers. No mass production, no identical copies.</p>
+      </div>
+    </section>
+
+    <section class="newsletter-band" aria-labelledby="newsletter-title">
+      <div class="container newsletter-inner">
+        <div class="newsletter-copy">
+          <h2 id="newsletter-title">10% off your first piece</h2>
+          <p>Receive private release notes and your welcome code.</p>
+        </div>
+        <form id="lead-form" class="lead-form" novalidate>
+          <div class="field">
+            <label for="lead-email">Email address</label>
+            <span id="email-hint" class="hint">Format: you@example.com</span>
+            <div class="input-row">
+              <input
+                type="email"
+                id="lead-email"
+                name="email"
+                inputmode="email"
+                autocomplete="email"
+                required
+                aria-describedby="email-hint"
+                data-error="email-error"
+                placeholder="amina@example.com"
+              >
+              <button type="submit" class="btn btn-primary">Send code</button>
+            </div>
+            <div id="email-error" class="error-msg">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" role="img" aria-label="Error">
+                <circle cx="8" cy="8" r="6.5" />
+                <path d="M8 4.5v4M8 11h.01" stroke-linecap="round" />
+              </svg>
+              <span>Enter an email address in the format you@example.com.</span>
+            </div>
+          </div>
+          <p id="lead-success" class="lead-success" hidden>
+            Code <strong>WELCOME10</strong> is ready to apply in your bag for 10% off.
+          </p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="footer-brand" href="#top" aria-label="Kosa Art home">
+        <img
+          src="assets/kosa-art-logo-stitch.jpg"
+          alt="Kosa Art."
+          class="footer-logo"
+          width="120"
+          height="120"
+          loading="lazy"
+        >
+      </a>
+
+      <nav class="footer-social" aria-label="Social links">
+        <a class="social-link" href="https://instagram.com" target="_blank" rel="noopener noreferrer">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+            <circle cx="12" cy="12" r="4" />
+            <circle cx="17.5" cy="6.5" r="0.8" fill="currentColor" stroke="none" />
+          </svg>
+          <span>Instagram</span>
+        </a>
+        <a class="social-link" href="https://wa.me/237600000000" target="_blank" rel="noopener noreferrer">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 11.5a8.5 8.5 0 0 1-12.6 7.4L3 20.5l1.6-5.2A8.5 8.5 0 1 1 21 11.5Z" />
+            <path d="M9.5 8.8c.2-.4.4-.4.7-.4h.5c.2 0 .4.1.5.4l.7 1.7c.1.2.1.4-.1.6l-.5.6c-.1.1-.1.3 0 .5.5.9 1.3 1.7 2.2 2.2.2.1.4.1.5 0l.6-.5c.2-.2.4-.2.6-.1l1.7.7c.3.1.4.3.4.5v.5c0 .3-.1.6-.4.7-.5.3-1.4.5-2.6.1-1.6-.5-3.4-2-4.6-3.7-1.1-1.5-1.3-2.9-.6-3.7Z" />
+          </svg>
+          <span>WhatsApp</span>
+        </a>
+      </nav>
+    </div>
+  </footer>
+
+  <dialog id="cart-dialog" class="cart-dialog" closedby="any" aria-labelledby="cart-title">
+    <div class="cart-shell">
+      <header class="cart-header">
+        <h2 id="cart-title">Your bag</h2>
+        <form method="dialog">
+          <button type="submit" class="btn-close" aria-label="Close bag">Close</button>
+        </form>
+      </header>
+
+      <div id="cart-body" class="cart-body">
+        <p id="cart-empty" class="cart-empty">Your bag is empty. Pick a piece to begin.</p>
+        <ul id="cart-items" class="cart-items" hidden></ul>
+      </div>
+
+      <footer id="cart-footer" class="cart-footer" hidden>
+        <div class="cart-promo">
+          <label class="promo-check">
+            <input type="checkbox" id="apply-welcome10">
+            <span>Apply <strong>WELCOME10</strong> (10% off first order)</span>
+          </label>
+        </div>
+
+        <div class="cart-summary">
+          <span>Total</span>
+          <strong id="cart-total">0 FCFA</strong>
+        </div>
+
+        <div class="payment-options">
+          <p class="payment-label">Pay via</p>
+          <div class="payment-pills">
+            <label class="radio-pill">
+              <input type="radio" name="payment" value="Mobile Money (MTN / Orange)" checked>
+              <span>Mobile Money</span>
+            </label>
+            <label class="radio-pill">
+              <input type="radio" name="payment" value="Cash on delivery">
+              <span>Pay on delivery</span>
+            </label>
+          </div>
+        </div>
+
+        <button type="button" id="checkout-btn" class="btn btn-primary btn-full">Complete order</button>
+      </footer>
+
+      <div id="order-confirmed" class="order-confirmed" hidden>
+        <p class="confirmed-heading">Order received</p>
+        <p id="confirmed-detail" class="confirmed-detail"></p>
+        <button type="button" id="continue-shopping" class="btn btn-outline">Back to shop</button>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>
