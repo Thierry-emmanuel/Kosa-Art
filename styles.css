@@ -793,3 +793,21 @@ dialog::backdrop {
   border: 0 !important;
   white-space: nowrap !important;
 }
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .product-media img,
+  .btn,
+  .cart-trigger,
+  .site-nav a,
+  .social-link {
+    transition: none;
+  }
+
+  .product-card:hover .product-media img {
+    transform: none;
+  }
+}

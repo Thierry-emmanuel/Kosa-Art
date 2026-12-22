@@ -28,13 +28,17 @@
       </nav>
 
       <a class="brand" href="#top" aria-label="Kosa Art home">
-        <img
-          src="assets/kosa-art-logo-stitch.jpg"
-          alt="Kosa Art."
-          class="brand-logo"
-          width="160"
-          height="160"
-        >
+        <picture>
+          <source type="image/webp" srcset="assets/kosa-art-logo-stitch.webp">
+          <img
+            src="assets/kosa-art-logo-stitch.jpg"
+            alt="Kosa Art."
+            class="brand-logo"
+            width="160"
+            height="160"
+            decoding="async"
+          >
+        </picture>
       </a>
 
       <div class="header-actions">
@@ -58,13 +62,22 @@
         </div>
 
         <div class="hero-media">
-          <img
-            src="assets/hero-hoodie.jpg"
-            alt="Woman outdoors wearing a rust-red and cream handwoven patterned hoodie"
-            width="800"
-            height="960"
-            fetchpriority="high"
-          >
+          <picture>
+            <source
+              type="image/webp"
+              srcset="assets/hero-hoodie-480w.webp 480w, assets/hero-hoodie-900w.webp 900w"
+              sizes="(max-width: 820px) 100vw, 48vw"
+            >
+            <img
+              src="assets/hero-hoodie.jpg"
+              alt="Woman outdoors wearing a rust-red and cream handwoven patterned hoodie"
+              width="800"
+              height="960"
+              fetchpriority="high"
+              loading="eager"
+              decoding="sync"
+            >
+          </picture>
         </div>
       </div>
     </section>
@@ -79,13 +92,21 @@
         <div class="product-grid">
           <article class="product-card" data-tone="navy" data-id="floral-dress" data-name="Floral dress" data-price="35000">
             <div class="product-media">
-              <img
-                src="assets/floral-dress.jpg"
-                alt="Handmade navy-blue and cream floral cotton dress"
-                width="600"
-                height="800"
-                loading="lazy"
-              >
+              <picture>
+                <source
+                  type="image/webp"
+                  srcset="assets/floral-dress-400w.webp 400w, assets/floral-dress-720w.webp 720w"
+                  sizes="(max-width: 600px) 92vw, (max-width: 1000px) 45vw, 23vw"
+                >
+                <img
+                  src="assets/floral-dress.jpg"
+                  alt="Handmade navy-blue and cream floral cotton dress"
+                  width="600"
+                  height="800"
+                  loading="lazy"
+                  decoding="async"
+                >
+              </picture>
             </div>
             <div class="product-body">
               <div class="product-meta">
@@ -99,13 +120,21 @@
 
           <article class="product-card" data-tone="olive" data-id="patchwork-trousers" data-name="Patchwork trousers" data-price="28000">
             <div class="product-media">
-              <img
-                src="assets/patchwork-trousers.jpg"
-                alt="Handmade olive-green and earthy ochre patchwork cotton trousers"
-                width="600"
-                height="800"
-                loading="lazy"
-              >
+              <picture>
+                <source
+                  type="image/webp"
+                  srcset="assets/patchwork-trousers-400w.webp 400w, assets/patchwork-trousers-720w.webp 720w"
+                  sizes="(max-width: 600px) 92vw, (max-width: 1000px) 45vw, 23vw"
+                >
+                <img
+                  src="assets/patchwork-trousers.jpg"
+                  alt="Handmade olive-green and earthy ochre patchwork cotton trousers"
+                  width="600"
+                  height="800"
+                  loading="lazy"
+                  decoding="async"
+                >
+              </picture>
             </div>
             <div class="product-body">
               <div class="product-meta">
@@ -119,13 +148,21 @@
 
           <article class="product-card" data-tone="brown" data-id="embroidered-jacket" data-name="Embroidered jacket" data-price="45000">
             <div class="product-media">
-              <img
-                src="assets/embroidered-jacket.jpg"
-                alt="Handmade cream and warm-brown hand-embroidered cotton jacket"
-                width="600"
-                height="800"
-                loading="lazy"
-              >
+              <picture>
+                <source
+                  type="image/webp"
+                  srcset="assets/embroidered-jacket-400w.webp 400w, assets/embroidered-jacket-720w.webp 720w"
+                  sizes="(max-width: 600px) 92vw, (max-width: 1000px) 45vw, 23vw"
+                >
+                <img
+                  src="assets/embroidered-jacket.jpg"
+                  alt="Handmade cream and warm-brown hand-embroidered cotton jacket"
+                  width="600"
+                  height="800"
+                  loading="lazy"
+                  decoding="async"
+                >
+              </picture>
             </div>
             <div class="product-body">
               <div class="product-meta">
@@ -139,13 +176,21 @@
 
           <article class="product-card" data-tone="rust" data-id="patterned-hoodie" data-name="Patterned hoodie" data-price="32000">
             <div class="product-media">
-              <img
-                src="assets/patterned-hoodie.jpg"
-                alt="Handmade rust-red and cream geometric patterned knit hoodie"
-                width="600"
-                height="800"
-                loading="lazy"
-              >
+              <picture>
+                <source
+                  type="image/webp"
+                  srcset="assets/patterned-hoodie-400w.webp 400w, assets/patterned-hoodie-720w.webp 720w"
+                  sizes="(max-width: 600px) 92vw, (max-width: 1000px) 45vw, 23vw"
+                >
+                <img
+                  src="assets/patterned-hoodie.jpg"
+                  alt="Handmade rust-red and cream geometric patterned knit hoodie"
+                  width="600"
+                  height="800"
+                  loading="lazy"
+                  decoding="async"
+                >
+              </picture>
             </div>
             <div class="product-body">
               <div class="product-meta">
@@ -212,14 +257,18 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <a class="footer-brand" href="#top" aria-label="Kosa Art home">
-        <img
-          src="assets/kosa-art-logo-stitch.jpg"
-          alt="Kosa Art."
-          class="footer-logo"
-          width="120"
-          height="120"
-          loading="lazy"
-        >
+        <picture>
+          <source type="image/webp" srcset="assets/kosa-art-logo-stitch.webp">
+          <img
+            src="assets/kosa-art-logo-stitch.jpg"
+            alt="Kosa Art."
+            class="footer-logo"
+            width="120"
+            height="120"
+            loading="lazy"
+            decoding="async"
+          >
+        </picture>
       </a>
 
       <nav class="footer-social" aria-label="Social links">
