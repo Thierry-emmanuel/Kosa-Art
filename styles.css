@@ -146,17 +146,17 @@ input {
   align-items: center;
   justify-content: center;
   justify-self: center;
-  inline-size: 148px;
-  block-size: 62px;
-  overflow: hidden;
   text-decoration: none;
 }
 
+.brand picture,
+.footer-brand picture {
+  display: contents;
+}
+
 .brand-logo {
-  inline-size: 100%;
-  block-size: 100%;
-  object-fit: contain;
-  transform: scale(1.75);
+  inline-size: auto;
+  block-size: 56px;
   mix-blend-mode: multiply;
 }
 
@@ -192,9 +192,8 @@ input {
     gap: 1rem;
   }
 
-  .brand {
-    inline-size: 120px;
-    block-size: 50px;
+  .brand-logo {
+    block-size: 46px;
   }
 }
 
@@ -568,17 +567,12 @@ input {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  inline-size: 112px;
-  block-size: 48px;
-  overflow: hidden;
   text-decoration: none;
 }
 
 .footer-logo {
-  inline-size: 100%;
-  block-size: 100%;
-  object-fit: contain;
-  transform: scale(1.75);
+  inline-size: auto;
+  block-size: 44px;
   mix-blend-mode: multiply;
 }
 
